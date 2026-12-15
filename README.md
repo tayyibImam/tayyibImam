@@ -77,7 +77,7 @@
 | [EventFlow](https://github.com/tayyibImam/EventFlow) | Event management system; built the backend and ran the team's Git workflow | React, Express, MySQL |
 | [TremorSense](https://github.com/tayyibImam/TremorSense) | Glove that measures hand tremor, plus a servo-stabilised spoon, in a team of six | ESP32, MPU6050, MAX30102 |
 | [Task API](https://github.com/tayyibImam/express-sqlite-rest-api) | REST API with validation and central error handling | Express, SQLite |
-| DiscountMate | Group car-buying app, in progress for my OOP lab | Java, Spring Boot |
+| DiscountMate | Group car-buying app, in progress for my Advanced OOP (AOOP) lab | Java, Spring Boot |
 
 ### Highlights
 - 🧩 370 problems solved on [Codeforces](https://codeforces.com/profile/alFaatih) (alFaatih)
