@@ -73,7 +73,7 @@
 ### Projects
 | Project | What it is | Stack |
 |---|---|---|
-| [baitulUlum](https://github.com/tayyibImam/baitulUlum) | Full-stack platform, live at baitululum.com, with bKash payments confirmed by transaction ID | Next.js, Express, Prisma, PostgreSQL |
+| [baitulUlum](https://www.baitululum.com/) | Full-stack platform, live at baitululum.com, with bKash payments confirmed by transaction ID | Next.js, Express, Prisma, PostgreSQL |
 | [EventFlow](https://github.com/tayyibImam/EventFlow) | Event management system; built the backend and ran the team's Git workflow | React, Express, MySQL |
 | [TremorSense](https://github.com/tayyibImam/TremorSense) | Glove that measures hand tremor, plus a servo-stabilised spoon, in a team of six | ESP32, MPU6050, MAX30102 |
 | [Task API](https://github.com/tayyibImam/express-sqlite-rest-api) | REST API with validation and central error handling | Express, SQLite |
