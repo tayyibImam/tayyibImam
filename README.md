@@ -82,4 +82,3 @@
 ### Highlights
 - 🧩 370 problems solved on [Codeforces](https://codeforces.com/profile/alFaatih) (alFaatih)
 - 🥉 2nd runner-up, BeatCode, Intra UIU Junior Programming Contest
-- 🎓 50% academic merit scholarship at UIU
